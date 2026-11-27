@@ -538,3 +538,17 @@ input:invalid:not(:placeholder-shown):not(:focus) {
 @media (prefers-reduced-motion: reduce) {
   * { animation-duration: 0.001ms !important; transition-duration: 0.001ms !important; }
 }
+
+
+/* Keep the main heading readable on narrower screens. */
+.title {
+  max-width: 100%;
+  font-size: clamp(2rem, 5vw, 3.6rem);
+  text-wrap: balance;
+}
+
+@media (max-width: 560px) {
+  .title {
+    font-size: clamp(2rem, 8vw, 2.6rem);
+  }
+}
